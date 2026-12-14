@@ -4,4 +4,4 @@
 
 | 类别 | 工作流 | 最新版本 |
 | --- | --- | --- |
-| text2img | [suski_pudding](text2img/suski_pudding/) | [v0.1.1](text2img/suski_pudding/versions/v0.1.1/workflow.json) |
+| text2img | [suski_pudding](text2img/suski_pudding/) | [v0.1.2](text2img/suski_pudding/versions/v0.1.2/workflow.json) |

@@ -8,8 +8,8 @@
   "tags": [],
   "archived": false,
   "cover": {
-    "url": "https://github.com/rainsuski/suski_workflow/releases/download/text2img-suski-moss-n746vu-v0.1.1/text2img-suski-moss-n746vu-v0.1.1-cover.png",
-    "sha256": "deb67c17332f39c9e1b4e5a12faa29ae60c9ecbc92b6df991a93c85d8bb24879"
+    "url": "https://github.com/rainsuski/suski_workflow/releases/download/text2img-suski-moss-n746vu-v0.1.2/text2img-suski-moss-n746vu-v0.1.2-cover.png",
+    "sha256": "670341a8f8e8bd90708ee5a066b8e04a9aeacbe2e62e2666b56e7c4ac174f8bb"
   },
   "versions": [
     {
@@ -259,6 +259,130 @@
       ],
       "models": [],
       "repository_path": "workflows/text2img/suski_pudding/versions/v0.1.1"
+    },
+    {
+      "version": "0.1.2",
+      "published_at": "2026-12-14T14:12:54.863000Z",
+      "release_tag": "text2img-suski-moss-n746vu-v0.1.2",
+      "changelog": "- 适配了最新版的ComfyUI-suski-PocketNAI，如果需要，使用前请手动更新",
+      "comfyui": {
+        "minimum": "0.46.2",
+        "maximum": "0.46.2"
+      },
+      "package": {
+        "url": "https://github.com/rainsuski/suski_workflow/releases/download/text2img-suski-moss-n746vu-v0.1.2/suski_pudding-v0.1.2.zip",
+        "size": 3547809,
+        "sha256": "02678c82a50ccafd7231000aa39fff9f54609c13f25f11d5cb6568adf748110c"
+      },
+      "preview": {
+        "url": "https://github.com/rainsuski/suski_workflow/releases/download/text2img-suski-moss-n746vu-v0.1.2/text2img-suski-moss-n746vu-v0.1.2-cover.png",
+        "sha256": "670341a8f8e8bd90708ee5a066b8e04a9aeacbe2e62e2666b56e7c4ac174f8bb"
+      },
+      "custom_nodes": [
+        {
+          "registry_id": null,
+          "name": "ComfyUI-Aaalice-Nodes",
+          "version": null,
+          "commit": "2395128e6f02d60ccc4c2b514201533cd8fd3f92",
+          "required": true,
+          "manual": true,
+          "source_url": "https://github.com/Aaalice233/ComfyUI-Aaalice-Nodes"
+        },
+        {
+          "registry_id": null,
+          "name": "ComfyUI-KJNodes",
+          "version": null,
+          "commit": "d3cfe21625e5170126ce06fbfcfe1d88108688c3",
+          "required": true,
+          "manual": true,
+          "source_url": "https://github.com/kijai/ComfyUI-KJNodes"
+        },
+        {
+          "registry_id": null,
+          "name": "ComfyUI-Lora-Manager",
+          "version": null,
+          "commit": "d4b82d98b2ac25f562fdd7f705a1289f4f40929d",
+          "required": true,
+          "manual": true,
+          "source_url": "https://github.com/willmiao/ComfyUI-Lora-Manager"
+        },
+        {
+          "registry_id": null,
+          "name": "ComfyUI-NVIDIA-RTX-VSR-Pro",
+          "version": null,
+          "commit": "49733df7a02446cf1c1fac4af6f6181682522303",
+          "required": true,
+          "manual": true,
+          "source_url": "https://github.com/whmc76/ComfyUI-NVIDIA-RTX-VSR-Pro"
+        },
+        {
+          "registry_id": null,
+          "name": "ComfyUI-Suski-Asset-Triage",
+          "version": null,
+          "commit": "020f1c698e29b7d87073a936563b126040ce7fcf",
+          "required": true,
+          "manual": true,
+          "source_url": "https://github.com/rainsuski/ComfyUI-Suski-Asset-Triage"
+        },
+        {
+          "registry_id": null,
+          "name": "ComfyUI-Suski-Dataflow-Probe",
+          "version": null,
+          "commit": "bc894c2ce98940c187da75aa72bfa3d708f5bbb5",
+          "required": true,
+          "manual": true,
+          "source_url": "https://github.com/rainsuski/ComfyUI-Suski-Dataflow-Probe"
+        },
+        {
+          "registry_id": null,
+          "name": "ComfyUI-Suski-Prompt-Vault",
+          "version": null,
+          "commit": "ca33a7cbc0f7678b2b0eeba8a3750af58a28b36f",
+          "required": true,
+          "manual": true,
+          "source_url": "https://github.com/rainsuski/ComfyUI-Suski-Prompt-Vault"
+        },
+        {
+          "registry_id": null,
+          "name": "ComfyUI-Suski-Toolkit",
+          "version": null,
+          "commit": "70645585de31645ee70659a22af8cf19cec05ab8",
+          "required": true,
+          "manual": true,
+          "source_url": "https://github.com/rainsuski/ComfyUI-Suski-Toolkit"
+        },
+        {
+          "registry_id": null,
+          "name": "rgthree-comfy",
+          "version": null,
+          "commit": "2c5342a8cb0eaecaabf61435a5f37dd594c510ba",
+          "required": true,
+          "manual": true,
+          "source_url": "https://github.com/rgthree/rgthree-comfy"
+        },
+        {
+          "registry_id": null,
+          "name": "SesquiLSR",
+          "version": null,
+          "commit": "befae004248c403f38b76b9f65fd43b901ea3eaa",
+          "required": true,
+          "manual": true,
+          "source_url": "https://github.com/LoganBooker/SesquiLSR"
+        }
+      ],
+      "inputs": [
+        {
+          "source": "570639274664361_004.png",
+          "archive": "inputs/1877e2424ea3-570639274664361_004.png",
+          "size": 3440349,
+          "sha256": "1877e2424ea3281c261546c8df8f43ad35e54d341fbf4b20d97c44f96ca2dda1",
+          "node_ids": [
+            "1761"
+          ]
+        }
+      ],
+      "models": [],
+      "repository_path": "workflows/text2img/suski_pudding/versions/v0.1.2"
     }
   ],
   "repository_path": "workflows/text2img/suski_pudding"

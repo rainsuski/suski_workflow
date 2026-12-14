@@ -1,0 +1,1 @@
+- 适配了最新版的ComfyUI-suski-PocketNAI，如果需要，使用前请手动更新
